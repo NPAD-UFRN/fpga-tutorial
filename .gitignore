@@ -1,0 +1,14 @@
+# O que a compilação e os exemplos geram dentro das pastas das partes.
+build_*/
+_x/
+.Xil/
+*.xo
+*.xclbin
+*.log
+*.jou
+*.str
+fib_tb/
+quadros/
+saida*/
+sequencia/
+*.pgm
