@@ -12,3 +12,6 @@ quadros/
 saida*/
 sequencia/
 *.pgm
+/parte-2-programar-e-rodar-na-u50/le_fib
+/parte-4-modelagem-sismica/*.png
+.run/

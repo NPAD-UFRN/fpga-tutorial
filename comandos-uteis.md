@@ -77,11 +77,11 @@ Dois detalhes do pyxrt 2.18: `run.wait(ms)` ignora o prazo e bloqueia até o ker
 
 ## No NPAD
 
-**Rodar de uma vez a partir da máquina pessoal.** Como a *home* é compartilhada entre o login e o `fpga0`, um programa de servidor pode ser enviado e executado num só comando, inclusive dentro de um script:
+**Rodar de uma vez a partir da máquina pessoal.** Como a *home* é compartilhada entre o login e o `fpga0`, um programa de servidor pode ser enviado e executado num só comando, inclusive dentro de um script (aqui, o `host_fib.py` da parte II, a partir da pasta `parte-2-programar-e-rodar-na-u50` do clone na máquina pessoal):
 
 ```bash
-scp -P 4422 host_fib.py <usuário>@sc2.npad.ufrn.br:FPGA_test/parte-2-programar-e-rodar-na-u50/
-ssh -p 4422 <usuário>@sc2.npad.ufrn.br 'ssh fpga0 "cd FPGA_test/parte-2-programar-e-rodar-na-u50 && source /opt/xilinx/xrt/setup.sh && python3 host_fib.py ../parte-1-gerar-o-xclbin/build_hw/fib.xclbin 0000:81:00.1"'
+scp -P 4422 src/host_fib.py <usuário>@sc2.npad.ufrn.br:FPGA_test/parte-2-programar-e-rodar-na-u50/src/
+ssh -p 4422 <usuário>@sc2.npad.ufrn.br 'ssh fpga0 "cd FPGA_test/parte-2-programar-e-rodar-na-u50 && source /opt/xilinx/xrt/setup.sh && python3 src/host_fib.py ../parte-1-gerar-o-xclbin/build_hw/fib.xclbin 0000:81:00.1"'
 ```
 
 **Código próprio.** Para levar uma pasta sua para o NPAD: `scp -P 4422 -r <pasta> <usuário>@sc2.npad.ufrn.br:FPGA_test/`.

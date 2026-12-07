@@ -21,7 +21,7 @@ As partes I e II são a base. As partes III, IV e V são independentes entre si 
 
 ## Os arquivos
 
-Cada parte é uma pasta com a página (`README.md`), os códigos que ela usa (kernels em C++ e programas de servidor em Python, comentados) e as figuras (`img/`). Os comandos supõem o repositório clonado em `~/FPGA_test`, na sua *home* do NPAD. O login do NPAD tem internet e compartilha a *home* com o `fpga0`, então o que for clonado pelo login aparece no `fpga0`:
+Cada parte é uma pasta com a página (`README.md`), os códigos que ela usa, em `src/` (kernels em C++ e programas de servidor em Python, comentados), e as figuras (`img/`). Os comandos supõem o repositório clonado em `~/FPGA_test`, na sua *home* do NPAD. O login do NPAD tem internet e compartilha a *home* com o `fpga0`, então o que for clonado pelo login aparece no `fpga0`:
 
 ```bash
 ssh -p 4422 <usuário>@sc2.npad.ufrn.br
