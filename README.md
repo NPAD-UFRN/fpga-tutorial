@@ -39,5 +39,3 @@ Os `.xclbin` não vêm no repositório: cada usuário gera os seus, uma vez (1 a
 Comandos aparecem em blocos de código, um por linha; o que estiver entre `<...>` você substitui. `<usuário>` é o seu usuário no NPAD; `<destino>` é a pasta onde o Vitis foi instalado na sua máquina (por exemplo `/opt/Xilinx`); `<bdf>` é o endereço PCIe de uma placa (tabela na parte II). As notas destacadas (**Nota.**, **Atenção.**) marcam pontos de atenção.
 
 **O que foi testado.** Tudo o que está marcado como *testado* foi executado no `fpga0` (Vitis 2024.2.2, XRT 2.18.179) e na máquina pessoal do autor (Vitis 2024.2). Os passos da interface gráfica foram conferidos no código da própria IDE, mas sem tela no `fpga0`; onde um rótulo puder variar, o texto diz.
-
-Gustavo Carvalho, NPAD – UFRN. Versão de 6 de dezembro de 2026.
